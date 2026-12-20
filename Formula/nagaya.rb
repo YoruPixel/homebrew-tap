@@ -2,18 +2,18 @@
 class Nagaya < Formula
   desc "Local development environments, described in one file"
   homepage "https://nagaya.yorupixel.io"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/YoruPixel/nagaya-releases/releases/download/v0.1.0/nagaya_darwin_arm64.tar.gz"
-    sha256 "6b55b3b48583644d5833d2f43b9a1889f79d32f845685e501c6125f5a7f7b23d"
+    url "https://github.com/YoruPixel/nagaya-releases/releases/download/v0.1.1/nagaya_darwin_arm64.tar.gz"
+    sha256 "ce66520ff0448a34a7e9321ae0a16f776ea15c431e8f25c5fc4c72d9b9a33864"
   end
   on_intel do
-    url "https://github.com/YoruPixel/nagaya-releases/releases/download/v0.1.0/nagaya_darwin_amd64.tar.gz"
-    sha256 "32c0f2c53b91e8f5f0672a06e8c294628939302fb4938fbe2f33db1ae88f0a74"
+    url "https://github.com/YoruPixel/nagaya-releases/releases/download/v0.1.1/nagaya_darwin_amd64.tar.gz"
+    sha256 "8503f0676db0ac9ad795e770321cdc572e86b0050ebdf2e9f839db3a25effcbb"
   end
 
   def install
