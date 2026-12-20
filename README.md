@@ -4,6 +4,6 @@ Apps by YoruPixel.
 
 | App | Install | What it is |
 |---|---|---|
-| Nagaya | `brew install yorupixel/tap/nagaya` | Local development environments, described in one file (no release yet) |
+| Nagaya | `brew install yorupixel/tap/nagaya` | Local development environments, described in one file |
 
 Always install by the full name, as above: Homebrew then trusts just that one.
